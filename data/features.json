@@ -1,5 +1,5 @@
 {
- "updated": "16 Nov 2026",
+ "updated": "1 Dec 2026",
  "licenceNote": "Microsoft 365 Copilot (Premium) is the paid work licence. It gives priority access and automatic use of your work data. Without it you get the Basic experience, which is more limited.",
  "licenceSource": {
   "label": "Microsoft Learn: What is Microsoft Copilot (updated 28 Oct 2026)",
@@ -29,6 +29,10 @@
   {
    "id": "powerpoint",
    "name": "PowerPoint"
+  },
+  {
+   "id": "interactive-slides",
+   "name": "Interactive Slides"
   },
   {
    "id": "onenote",

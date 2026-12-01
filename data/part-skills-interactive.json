@@ -1,0 +1,62 @@
+{
+ "features": [
+  {
+   "id": "skills-interactive-slide-prompt-writer",
+   "app": "skills",
+   "title": "Interactive slide prompt writer (PowerPoint)",
+   "summary": "Tell it the slide you want people to click through. It tells you how to prepare the deck first, then writes the prompt to paste into Copilot's Create interactive slide skill. It covers dashboards, timelines, comparisons, before and after sliders, step-by-step explainers, quizzes, calculators, clickable diagrams, explorers, agendas and spotlight effects. It writes prompts and advice only and changes nothing in your deck.",
+   "status": "unstated",
+   "where": "",
+   "steps": [
+    "Select Download below and unzip the file.",
+    "In the Copilot pane in PowerPoint, select the + menu, then Choose skills, then Manage skills, then Add skill, and upload the zip.",
+    "Select the slide you want to make interactive.",
+    "Type @interactive-slide-prompt-writer and describe the slide.",
+    "Do its Prepare the deck first steps, start a new Copilot chat, and paste the prompt. Then send the follow-ups one at a time."
+   ],
+   "flow": [
+    "Download",
+    "Add skill",
+    "@interactive-slide-prompt-writer",
+    "Prepare, then paste"
+   ],
+   "prompts": [
+    "@interactive-slide-prompt-writer Make this slide interactive for the board.",
+    "@interactive-slide-prompt-writer Before and after slider of our old process and the new one.",
+    "@interactive-slide-prompt-writer A five question quiz from the questions in my notes.",
+    "@interactive-slide-prompt-writer A calculator that shows hours saved per week for a team of 40."
+   ],
+   "limits": [
+    "Every answer starts with how to prepare the deck: which slide to select, what to put on it and in what order, and which file to attach. For example, a slider with your own photos needs both photos on one slide first.",
+    "It never invents figures. Without data it asks for the table or file. Sample numbers are labelled Illustrative, and calculator results Estimate.",
+    "The prompts ask for a Reset button, keyboard access and a starting view that still makes sense as an image, because phones, print and PDF show a still image.",
+    "Tested by following the skill files on fictional decks, not yet in a live tenant. The full pack includes a setup guide, Agent Builder instructions and a fallback prompt for Copilot Prompt Gallery.",
+    "Community skill, not from Microsoft. Built from Microsoft's support page, the Microsoft Copilot Blog and Mike Tholfsen's tutorial. Try it first on a deck with nothing sensitive in it."
+   ],
+   "download": {
+    "url": "skills/interactive-slide-prompt-writer.zip",
+    "label": "Download interactive-slide-prompt-writer.zip"
+   },
+   "download2": {
+    "url": "skills/interactive-slide-prompt-writer-pack.zip",
+    "label": "Download the full pack (guide, Agent Builder instructions, fallback prompt)"
+   },
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   },
+   "checked": "2026-12-01"
+  }
+ ],
+ "issues": [],
+ "changes": [
+  {
+   "date": "2026-12-01",
+   "text": "New on this page: an Interactive Slides tab, and an interactive slide prompt writer skill on the Skills tab.",
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   }
+  }
+ ]
+}

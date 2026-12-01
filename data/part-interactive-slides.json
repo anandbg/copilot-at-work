@@ -1,0 +1,353 @@
+{
+ "features": [
+  {
+   "id": "interactive-slides-ribbon-button",
+   "app": "interactive-slides",
+   "title": "Start from the Interactive Slide button",
+   "summary": "An interactive slide is a slide your audience can click, filter or step through. The quickest way in is the Interactive Slide button on the ribbon, which opens Copilot with a starting point.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Open your deck in PowerPoint.",
+    "On the Home or Insert tab, select Interactive Slide.",
+    "Pick a category: Summary, Dashboard, Timeline, Comparison or Custom.",
+    "Copilot opens with the request started. Add what you want and send it.",
+    "Review the new slide and try clicking it."
+   ],
+   "flow": [
+    "Home or Insert",
+    "Interactive Slide",
+    "Pick a category",
+    "Describe it"
+   ],
+   "prompts": [
+    "Add a dashboard from this slide, with a full funnel analysis plus filters to explore the data.",
+    "Turn the dates on this slide into a timeline I can click through year by year.",
+    "Create a clean comparison of our three service tiers. Compare by use case, speed and cost.",
+    "Summarise this deck on one interactive slide I can use as the agenda."
+   ],
+   "limits": [
+    "Licence: Microsoft's support page lists Microsoft 365 Copilot Basic and Premium. The video says you need Copilot Premium. If you can't see the button, ask your IT team.",
+    "The five categories come from the Tech Community post and the video. The support page just says suggested categories or a custom slide.",
+    "In the video, the button simply starts the Create interactive slide skill for you.",
+    "Microsoft says to be specific about the type of slide you want so Copilot can match your story."
+   ],
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-use-skill",
+   "app": "interactive-slides",
+   "title": "Use the Create interactive slide skill in Copilot",
+   "summary": "You can also ask for an interactive slide from the Copilot pane. Call the Create interactive slide skill and describe the slide you want.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Open the Copilot pane in PowerPoint.",
+    "Type @ in the prompt box, or open the skill picker.",
+    "Select Create interactive slide.",
+    "Describe the slide and send it.",
+    "If Copilot asks you to pick a style, choose one and select Confirm."
+   ],
+   "flow": [
+    "Open Copilot",
+    "Type @",
+    "Create interactive slide",
+    "Describe it"
+   ],
+   "prompts": [
+    "@create interactive slide Make a slide with a vertical bar that slides side to side, showing an empty room, then the same room furnished in four styles. Add an autoplay option.",
+    "@create interactive slide Show the anatomy of a mountain bike, assembled and exploded, with each part clickable.",
+    "@create interactive slide Explain how a phone sends a message over Wi-Fi, step by step, with a Send button.",
+    "@create interactive slide Build a slider that shows how the average changes as I add sample points."
+   ],
+   "limits": [
+    "The skill name shown in your build may differ slightly. One community writer saw both create-interactive-slides and create-interactive-slide.",
+    "The style question and the Confirm button come from the video. Your screen may differ.",
+    "Prompts above follow examples in the Mike Tholfsen video. Copilot also reads the rest of your deck and can match its format."
+   ],
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-from-your-data",
+   "app": "interactive-slides",
+   "title": "Build a dashboard or timeline from your own file",
+   "summary": "Copilot can base an interactive slide on content you already have, such as an Excel workbook or a project document. It fills in the numbers and dates from your file.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Open the Copilot pane and start the Create interactive slide skill.",
+    "Ask for a dashboard, timeline or summary.",
+    "Add your file. In the video, this is the + button in the prompt box.",
+    "Send the prompt and check the figures against your file."
+   ],
+   "flow": [
+    "Interactive Slide",
+    "Add your file",
+    "Send"
+   ],
+   "prompts": [
+    "Add a data dashboard with key insights from the attached FY26 report.",
+    "Build a dashboard from a snapshot of the data in the attached sales workbook, with a filter by region.",
+    "Make a timeline from the attached project plan with a short note for each milestone.",
+    "Summarise the attached proposal as an interactive slide I can walk through with the team."
+   ],
+   "limits": [
+    "Microsoft calls this grounding in your work content (Work IQ). The page names an Excel snapshot and a project document as examples.",
+    "It is a snapshot. Nothing on the page says the slide updates when the file changes.",
+    "Copilot can get things wrong. Microsoft says to review and verify the content before you present or share."
+   ],
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-convert-slide",
+   "app": "interactive-slides",
+   "title": "Turn a busy slide into an interactive one",
+   "summary": "If a slide is a long list or a dense table, you can ask Copilot to make it interactive. In the video this turned an agenda, a list of 38 languages and a buyer persona slide into slides you can filter and click.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Go to the slide you want to change.",
+    "Select Interactive Slide on the ribbon, or call the skill in Copilot.",
+    "Ask Copilot to make this slide interactive.",
+    "Click through the result in Slide Show before you rely on it."
+   ],
+   "flow": [
+    "Select the slide",
+    "Interactive Slide",
+    "Make it interactive"
+   ],
+   "prompts": [
+    "Make this an interactive slide.",
+    "Make this agenda interactive. Show what is covered in each section of the deck.",
+    "Make this list interactive, with filters by region and a search box.",
+    "Turn these buyer personas into an interactive slide where I click a persona to see its details."
+   ],
+   "limits": [
+    "Examples come from the video. Microsoft pages do not list these use cases.",
+    "Copilot read the whole deck to build the agenda example, so check it picked up the right sections.",
+    "Microsoft says interactive slides are made for the full slide. On Mac and iPad, other content on the slide shows behind the interactive part."
+   ],
+   "source": {
+    "label": "Mike Tholfsen, PowerPoint Copilot Interactive Slides: Full Tutorial (YouTube, 26 Oct 2026)",
+    "url": "https://youtu.be/9ESy0tNudng"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-refine",
+   "app": "interactive-slides",
+   "title": "Change an interactive slide by asking Copilot",
+   "summary": "You cannot edit an interactive slide like normal shapes and text. You change it by asking Copilot, which updates the slide for you.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Select the interactive slide.",
+    "Keep the Copilot pane open.",
+    "Type the change you want and send it.",
+    "Check the whole slide after each change."
+   ],
+   "flow": [
+    "Select slide",
+    "Copilot pane",
+    "Ask for a change"
+   ],
+   "prompts": [
+    "Make this a bar chart.",
+    "Add a filter by region.",
+    "Match the colours to my theme.",
+    "Add previous and next buttons and speaker notes for each step."
+   ],
+   "limits": [
+    "Microsoft says interactive slides are created and updated through Copilot, not by editing the slide directly.",
+    "The first three prompts are the examples on the Microsoft support page.",
+    "A reader comment on the Tech Community post says a change can affect other parts of the slide too. This is not confirmed by Microsoft."
+   ],
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-prompt-patterns",
+   "app": "interactive-slides",
+   "title": "Prompt patterns that work well",
+   "summary": "Good prompts describe what happens when someone clicks, not just how the slide looks. Here are patterns seen in Microsoft and community examples.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Say the type: dashboard, timeline, comparison, slider, quiz or step-through.",
+    "Say what each click, slider or button does.",
+    "Say the starting state and what changes on screen.",
+    "Prefer click to select over drag and drop."
+   ],
+   "flow": [
+    "Pick a pattern",
+    "Describe the clicks",
+    "Send"
+   ],
+   "prompts": [
+    "Create a before and after slider with a vertical divider I can drag, old process on the left, new process on the right.",
+    "Create a five-question quiz on this deck. Show the answer and a one-line reason after each pick, and a score at the end.",
+    "Create a calculator slide with sliders for team size and hours saved per week that shows the total hours saved.",
+    "Create a step-by-step explainer with Previous step, Next step and Show all steps buttons."
+   ],
+   "limits": [
+    "The before and after slider and step buttons come from the video. The quiz idea comes from a community post. The calculator prompt is a suggested pattern, not from a source.",
+    "A community writer found drag and drop unreliable and rebuilt it as click to select and click to place.",
+    "Scores or recommendations on a slide come from made-up logic unless you give real data. Label them clearly.",
+    "To get a full prompt with deck preparation steps written for you, use the interactive slide prompt writer on the Skills tab."
+   ],
+   "source": {
+    "label": "PowerPoint interactive slides skill: first look (Flow Alt Delete, community, 9 Sep 2026)",
+    "url": "https://flowaltdelete.ca/2026/09/09/powerpoint-interactive-slides-skill-first-look"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-present-share",
+   "app": "interactive-slides",
+   "title": "Present and share interactive slides",
+   "summary": "You can click through an interactive slide while you present. Anyone you share the deck with can explore it, even without a Copilot licence. Phones, print and PDF show a still picture.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Start Slide Show, or use Presenter View on Windows, web or iPad.",
+    "Press Tab to move into the interactive part, then Tab through its controls.",
+    "Press Esc to go back to PowerPoint. Press Esc again to leave the slide show.",
+    "Use the left and right arrow keys to change slides at any time."
+   ],
+   "flow": [
+    "Slide Show",
+    "Tab in",
+    "Esc out"
+   ],
+   "prompts": [
+    "Add speaker notes that explain what to click on this slide.",
+    "Add a reset button that returns the slide to its starting view.",
+    "Make the slide work by keyboard, with a visible focus outline on every control."
+   ],
+   "limits": [
+    "On Mac, the slide is interactive in slide show but not in presenter view.",
+    "In PowerPoint Live in Teams, each attendee clicks on their own copy. They do not see what the presenter clicks.",
+    "iPhone, Android, printing and PDF export show a non-interactive image of the slide.",
+    "When you reopen the file, the slide goes back to its starting layout."
+   ],
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   },
+   "checked": "2026-12-01"
+  },
+  {
+   "id": "interactive-slides-community-library",
+   "app": "interactive-slides",
+   "title": "Borrow ideas from a community prompt library",
+   "summary": "A public GitHub repo by Rolly Seth has four long, detailed prompts for showpiece interactive slides. They show how much detail a strong prompt can carry.",
+   "status": "available",
+   "where": "",
+   "steps": [
+    "Open the repo and go to samples, then powerpoint-interactivity.",
+    "Pick a sample and watch its demo.",
+    "Read the prompt and adapt it to your own content.",
+    "Run your version with the Create interactive slide skill."
+   ],
+   "flow": [
+    "Open repo",
+    "Pick a sample",
+    "Adapt the prompt"
+   ],
+   "prompts": [
+    "@create interactive slide Create a full-bleed before and after slider for this slide, with a drag handle and the labels Before and After.",
+    "@create interactive slide Add a soft spotlight that follows the pointer and reveals the colour image under an outline layer.",
+    "@create interactive slide Hide the title behind a curtain that opens when I press Space or drag it."
+   ],
+   "limits": [
+    "The repo has no licence file, so the prompts are not quoted here. Link to them and write your own version.",
+    "The repo says samples are provided as is, without warranty. Review all output before sharing.",
+    "These are visual showpieces. For work slides, the dashboard, timeline and comparison patterns are more useful."
+   ],
+   "source": {
+    "label": "RollySeth/copilot-powerpoint-workiq-image-prompts (GitHub, community)",
+    "url": "https://github.com/RollySeth/copilot-powerpoint-workiq-image-prompts/tree/main/samples/powerpoint-interactivity"
+   },
+   "checked": "2026-12-01"
+  }
+ ],
+ "issues": [
+  {
+   "app": "interactive-slides",
+   "level": "confirmed",
+   "text": "On Mac you can interact with the slide in slide show but not in presenter view. Microsoft says presenter view support is planned.",
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   }
+  },
+  {
+   "app": "interactive-slides",
+   "level": "confirmed",
+   "text": "In PowerPoint Live in Teams, attendees see only their own clicks, not the presenter's. Syncing is planned.",
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   }
+  },
+  {
+   "app": "interactive-slides",
+   "level": "confirmed",
+   "text": "iPhone, Android, printing and PDF export show a non-interactive image of the slide.",
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   }
+  },
+  {
+   "app": "interactive-slides",
+   "level": "community",
+   "text": "Drag and drop built by Copilot looked right but did not work reliably. The writer rebuilt it as click to select and click to place.",
+   "source": {
+    "label": "PowerPoint interactive slides skill: first look (Flow Alt Delete, community, 9 Sep 2026)",
+    "url": "https://flowaltdelete.ca/2026/09/09/powerpoint-interactive-slides-skill-first-look"
+   }
+  }
+ ],
+ "changes": [
+  {
+   "date": "2026-10-16",
+   "text": "Microsoft announced the Interactive Slide button and Create interactive slide skill, rolling out to Windows, Mac and web by end of October 2026.",
+   "source": {
+    "label": "Transform your storytelling with interactive slides in PowerPoint (Microsoft Copilot Blog, Tech Community, 16 Oct 2026)",
+    "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/transform-your-storytelling-with-interactive-slides-in-powerpoint/4564287"
+   }
+  },
+  {
+   "date": "2026-10-13",
+   "text": "Microsoft published the support page for interactive slides. It says no separate licence is needed and there are no admin controls.",
+   "source": {
+    "label": "Create interactive slides with Copilot in PowerPoint (Microsoft Support, ms.date 13 Oct 2026)",
+    "url": "https://support.microsoft.com/en-gb/powerpoint/copilot/create-interactive-slides-with-copilot-in-powerpoint"
+   }
+  },
+  {
+   "date": "2026-10-07",
+   "text": "Message Center MC1461152 updated with the worldwide rollout from mid-October to end of October 2026.",
+   "source": {
+    "label": "MC1461152 Create interactive slides in PowerPoint with Copilot skill (Message Center mirror, updated 7 Oct 2026)",
+    "url": "https://mc.merill.net/message/MC1461152"
+   }
+  }
+ ]
+}
